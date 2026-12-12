@@ -14,3 +14,12 @@ node_modules/
 .venv/
 venv/
 
+
+# Cubic working files
+backup-live/
+backup-root/
+custom-disk/
+custom-live/
+custom-root/
+cubic.conf
+partition-*.img
