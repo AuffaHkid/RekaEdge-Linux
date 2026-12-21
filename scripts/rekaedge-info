@@ -1,0 +1,19 @@
+#!/bin/bash
+
+echo "===== REKAEDGE LINUX INFORMATION ====="
+cat /etc/rekaedge-release
+
+echo "Architecture: $(uname -m)"
+echo "Kernel: $(uname -r)"
+
+echo "===== IOT APPLICATIONS ====="
+
+for pkg in arduino mosquitto wireshark geany minicom sqlitebrowser gnuplot-qt
+do
+    if dpkg-query -W -f='${Status}' "$pkg" 2>/dev/null | grep -q "install ok installed"
+    then
+        echo "[OK] $pkg"
+    else
+        echo "[MISSING] $pkg"
+    fi
+done

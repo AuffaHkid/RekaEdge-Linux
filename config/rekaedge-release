@@ -1,0 +1,5 @@
+NAME="RekaEdge Linux"
+VERSION="1.0"
+BASE="Ubuntu 24.04 LTS"
+EDITION="IoT and Edge Computing"
+MIRROR="https://mirror.herza.id/ubuntu/"
