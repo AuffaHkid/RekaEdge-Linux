@@ -1,0 +1,12 @@
+*.iso
+*.vdi
+*.vmdk
+*.vbox
+*.vbox-prev
+*.sav
+*.log
+.env
+*.pem
+*.key
+Build/
+Output/
